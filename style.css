@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #212121;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+
+}
+div{
+    width: auto;
+    background-color: black;
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 400px;
+    min-width: 200px;
+    height: auto;
+    box-shadow: 0px 0px 24px #f6f5f5;
+}
+h2{
+    text-align: center;
+}
+form{
+    margin: 10px;
+    margin-top: 20px;
+    display: flex;
+}
+form input , button{
+    font-size: 20px;
+}
+form input{
+    padding: 1rem;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border: none;
+    outline: none;
+}
+form button{
+    padding: 1rem;
+    background-color: rgb(189, 137, 238);
+    border: none;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+li{
+    list-style: none;
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+.delete-btn{
+    background-color:  rgb(189, 137, 238);
+    padding: 5px 10px;
+    align-items: end;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    box-shadow: 0px -1px 10px rgb(157, 157, 157);
+    font-size: 16px;
+}
+
+
+
