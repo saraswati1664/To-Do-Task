@@ -5,17 +5,20 @@ let arr = [];
 let submitbtn = document.querySelector('#submit')
 submitbtn.addEventListener('click', (event) =>{
     event.preventDefault();
-    addElement()
+    addElement(); // call function
 })
 
 // to add element in array
 const addElement = () =>{
     let input = document.querySelector('#input').value;
+    if (input === "") return; 
     arr.push(input);  //push new value
     console.log(arr);
-    showValue();
+    showValue(); //call a function
 }
-let lists = document.querySelector('#ul-list')
+
+
+let lists = document.querySelector('#ul-list') // ul list
 
 //print value
 const showValue = () =>{
@@ -28,5 +31,10 @@ const showValue = () =>{
         btn.innerText = "x";
         btn.className = "delete-btn";
         li.appendChild(btn)
+        btn.addEventListener('click', ()=>{
+        arr.pop();
+        showValue();
+
+        })
     }
 }
