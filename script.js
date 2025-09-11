@@ -23,7 +23,7 @@ let lists = document.querySelector('#ul-list') // ul list
 //print value
 const showValue = () =>{
     lists.innerText = '';
-     for(let i = 0; i<arr.length;i++){
+    for(let i = 0; i<arr.length;i++){
         const li = document.createElement("li");
         li.innerText = arr[i];
         lists.appendChild(li);
@@ -32,7 +32,8 @@ const showValue = () =>{
         btn.className = "delete-btn";
         li.appendChild(btn)
         btn.addEventListener('click', ()=>{
-        arr.pop();
+        arr.splice(i, 1); // i se start kro or 1 item delete kro
+        console.log(arr);
         showValue();
 
         })
